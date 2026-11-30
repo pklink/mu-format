@@ -42,7 +42,7 @@ dependencies {
     implementation 'ch.qos.logback:logback-classic:1.6.7'
 
     // Architecture support
-    implementation 'org.jmolecules:jmolecules-ddd:2.0.1'
+    implementation 'org.jmolecules:jmolecules-ddd:2.1.0'
 
     // Null safety
     implementation 'org.jspecify:jspecify:1.0.1'
